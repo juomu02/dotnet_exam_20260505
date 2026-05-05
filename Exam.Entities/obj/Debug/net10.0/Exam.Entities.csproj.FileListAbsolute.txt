@@ -1,0 +1,11 @@
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Entities\bin\Debug\net10.0\Exam.Entities.deps.json
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Entities\bin\Debug\net10.0\Exam.Entities.dll
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Entities\bin\Debug\net10.0\Exam.Entities.pdb
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Entities\obj\Debug\net10.0\Exam.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Entities\obj\Debug\net10.0\Exam.Entities.AssemblyInfoInputs.cache
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Entities\obj\Debug\net10.0\Exam.Entities.AssemblyInfo.cs
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Entities\obj\Debug\net10.0\Exam.Entities.csproj.CoreCompileInputs.cache
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Entities\obj\Debug\net10.0\Exam.Entities.dll
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Entities\obj\Debug\net10.0\refint\Exam.Entities.dll
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Entities\obj\Debug\net10.0\Exam.Entities.pdb
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Entities\obj\Debug\net10.0\ref\Exam.Entities.dll

@@ -1,0 +1,17 @@
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Repository\bin\Debug\net10.0\Exam.Repository.deps.json
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Repository\bin\Debug\net10.0\Exam.Repository.dll
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Repository\bin\Debug\net10.0\Exam.Repository.pdb
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Repository\bin\Debug\net10.0\Exam.Entities.dll
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Repository\bin\Debug\net10.0\Exam.Entities.pdb
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Repository\obj\Debug\net10.0\Exam.Repository.csproj.AssemblyReference.cache
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Repository\obj\Debug\net10.0\Exam.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Repository\obj\Debug\net10.0\Exam.Repository.AssemblyInfoInputs.cache
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Repository\obj\Debug\net10.0\Exam.Repository.AssemblyInfo.cs
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Repository\obj\Debug\net10.0\Exam.Repository.csproj.CoreCompileInputs.cache
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Repository\obj\Debug\net10.0\Exam.Rep.2D427AF2.Up2Date
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Repository\obj\Debug\net10.0\Exam.Repository.dll
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Repository\obj\Debug\net10.0\refint\Exam.Repository.dll
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Repository\obj\Debug\net10.0\Exam.Repository.pdb
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Repository\obj\Debug\net10.0\ref\Exam.Repository.dll
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Repository\bin\Debug\net10.0\Exam.Data.dll
+C:\Users\VHJP\Documents\exam_jm\Exam\Exam.Repository\bin\Debug\net10.0\Exam.Data.pdb

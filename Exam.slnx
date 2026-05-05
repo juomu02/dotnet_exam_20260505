@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Exam.API/Exam.API.csproj" />
+  <Project Path="Exam.Data/Exam.Data.csproj" />
+  <Project Path="Exam.Entities/Exam.Entities.csproj" />
+  <Project Path="Exam.Repository/Exam.Repository.csproj" />
+</Solution>
